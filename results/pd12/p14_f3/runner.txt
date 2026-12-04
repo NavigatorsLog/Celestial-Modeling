@@ -745,3 +745,6 @@ Model name:                              Intel(R) Xeon(R) 6975P-C
 session started 2026-12-04T00:41:58Z
 4
 Model name:                              Intel(R) Xeon(R) 6975P-C
+session started 2026-12-04T06:12:21Z
+4
+Model name:                              AMD EPYC 9V45 96-Core Processor
