@@ -796,3 +796,6 @@ Model name:                              AMD EPYC 9V45 96-Core Processor
 session started 2026-12-07T16:57:01Z
 4
 Model name:                              AMD EPYC 9V45 96-Core Processor
+session started 2026-12-07T22:28:07Z
+4
+Model name:                              AMD EPYC 9V45 96-Core Processor
