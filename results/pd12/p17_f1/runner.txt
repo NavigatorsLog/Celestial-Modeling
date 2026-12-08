@@ -802,3 +802,6 @@ Model name:                              Intel(R) Xeon(R) 6975P-C
 session started 2026-12-08T09:30:33Z
 4
 Model name:                              AMD EPYC 9V74 80-Core Processor
+session started 2026-12-08T15:01:58Z
+4
+Model name:                              Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
