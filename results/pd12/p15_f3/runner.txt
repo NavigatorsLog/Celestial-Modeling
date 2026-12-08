@@ -799,3 +799,6 @@ Model name:                              AMD EPYC 7763 64-Core Processor
 session started 2026-12-08T03:59:20Z
 4
 Model name:                              AMD EPYC 7763 64-Core Processor
+session started 2026-12-08T09:30:38Z
+4
+Model name:                              Intel(R) Xeon(R) 6975P-C

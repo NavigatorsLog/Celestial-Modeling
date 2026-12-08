@@ -802,3 +802,6 @@ Model name:                              INTEL(R) XEON(R) PLATINUM 8573C
 session started 2026-12-08T03:59:30Z
 4
 Model name:                              Intel(R) Xeon(R) 6975P-C
+session started 2026-12-08T09:30:42Z
+4
+Model name:                              Intel(R) Xeon(R) 6975P-C
