@@ -808,3 +808,6 @@ Model name:                              Intel(R) Xeon(R) 6975P-C
 session started 2026-12-08T20:32:37Z
 4
 Model name:                              Intel(R) Xeon(R) 6975P-C
+session started 2026-12-09T02:03:58Z
+4
+Model name:                              AMD EPYC 7763 64-Core Processor
