@@ -823,3 +823,6 @@ Model name:                              INTEL(R) XEON(R) PLATINUM 8573C
 session started 2026-12-09T18:36:55Z
 4
 Model name:                              AMD EPYC 7763 64-Core Processor
+session started 2026-12-10T00:07:47Z
+4
+Model name:                              Intel(R) Xeon(R) 6975P-C
