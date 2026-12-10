@@ -823,3 +823,6 @@ Model name:                              AMD EPYC 9V45 96-Core Processor
 session started 2026-12-10T00:07:50Z
 4
 Model name:                              AMD EPYC 9V45 96-Core Processor
+session started 2026-12-10T05:38:42Z
+4
+Model name:                              INTEL(R) XEON(R) PLATINUM 8573C
