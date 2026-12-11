@@ -841,3 +841,6 @@ Model name:                              Intel(R) Xeon(R) Platinum 8370C CPU @ 2
 session started 2026-12-11T09:13:43Z
 4
 Model name:                              Intel(R) Xeon(R) 6975P-C
+session started 2026-12-11T14:45:22Z
+4
+Model name:                              Intel(R) Xeon(R) 6975P-C
