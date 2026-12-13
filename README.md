@@ -28,7 +28,13 @@ Known issue [CL]: in the module's hit-and-run branch, the interacting fraction b
 2. P-D12 (confirmatory, preregistered): 20 paired runs (real size and 3x, same seed per pair), 10 extra real-size control runs, and one same-seed repeat. The analysis script is frozen and hashed, and the preregistration must pass its certification check, before any P-D12 run starts.
 
 ## Publish either way
-The P-D12 verdict, accepted, not accepted, or inconclusive, will be reported here at equal prominence.
+## P-D12 verdict: INSTRUMENT FAILURE (12 December 2026)
+
+The frozen analysis (pd12_analysis.py, SHA-256 8c3a1f93..., config 32d3bc9c... after amendment P-D12a) was run once, on 12 December 2026, and returned **INSTRUMENT FAILURE**: the reproducibility ceiling failed. The same-seed repeat (rep_p01_f1) does not reproduce its original (p01_f1). The two collision logs agree for the first 41 collisions, to 2.147 Myr, then diverge; the original reached the matched stage at 5.70 Myr, the repeat at 4.47 Myr. Under the preregistration this ends P-D12: no pair statistic (R, dF) was examined and none is reported. The result file is results/pd12/VERDICT.json.
+
+What this means in plain language: the test was built so that it would refuse to give an answer if the simulation could not give the same answer twice from the same starting point. It could not, so the test gives no answer about radius inflation, and that is the correct outcome, not a failure of the method.
+
+Diagnosis, from the logs only [CL]: the divergence point lies inside a session for both runs, so it is not a resume bug at the boundary itself. Two causes remain and cannot be separated with the saved files: (1) the runs were resumed at different simulated times (p01_f1 at 1.64 and 2.27 Myr around the divergence, the repeat at 1.84 Myr), so the saved state may not be bit-complete; (2) each run's sessions landed on five different processor models (AMD EPYC 7763, 9V45, 9V74; Intel Xeon 8573C, 6973P), while the October bit-identity check covered only EPYC 7763 against Xeon 8370C or 8573C. Any fix is a new instrument and needs a new preregistration. Separately, run p09_f1 never reached the stage and was retired under P-D12a before the analysis ran; that retirement is now beside the point but stays on record.
 
 ## License
 GPL-3.0 [CBH], see LICENSE. It matches the GPL-3.0 fragmentation module compiled into formation_run.
