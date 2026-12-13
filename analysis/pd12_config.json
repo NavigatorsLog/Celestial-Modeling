@@ -1,5 +1,5 @@
 {
- "_note": "P-D12 configuration. Stage set by CBH on 5 October 2026 (small-body pool at 0.75 of start). Amendments approved by CBH on 4 October 2026 (ratio of summed S; rule v2). Certified by freeze_and_check.py against preregistrations/P-D12.md; any change to this file is a new instrument.",
+ "_note": "P-D12 configuration. Stage set by CBH on 5 October 2026 (small-body pool at 0.75 of start). Amendments approved by CBH on 4 October 2026 (ratio of summed S; rule v2). Certified by freeze_and_check.py against preregistrations/P-D12.md; any change to this file is a new instrument. Amendment P-D12a (12 December 2026, approved by CBH before any stripping statistic was computed): run p09_f1 retired as stage-unreachable under the result-blind rule in preregistrations/P-D12a.md (no collision for at least 100 Myr of simulated time while the small-body pool stayed above the stage fraction); pair 9 and control pair 9 are removed as a unit. 19 pairs, 9 controls, 1 repeat remain.",
  "certified": true,
  "stage_measure": "small",
  "stage_fraction": 0.75,
@@ -119,20 +119,6 @@
    "id": "p08_f3",
    "dir": "results/pd12/p08_f3",
    "seed": 1008,
-   "factor": 3,
-   "role": "pair"
-  },
-  {
-   "id": "p09_f1",
-   "dir": "results/pd12/p09_f1",
-   "seed": 1009,
-   "factor": 1,
-   "role": "pair"
-  },
-  {
-   "id": "p09_f3",
-   "dir": "results/pd12/p09_f3",
-   "seed": 1009,
    "factor": 3,
    "role": "pair"
   },
@@ -402,10 +388,6 @@
    "f3": "p08_f3"
   },
   {
-   "f1": "p09_f1",
-   "f3": "p09_f3"
-  },
-  {
    "f1": "p10_f1",
    "f3": "p10_f3"
   },
@@ -484,10 +466,6 @@
    "b": "c08_f1"
   },
   {
-   "a": "p09_f1",
-   "b": "c09_f1"
-  },
-  {
    "a": "p10_f1",
    "b": "c10_f1"
   }
@@ -495,5 +473,30 @@
  "repeat": {
   "original": "p01_f1",
   "repeat": "rep_p01_f1"
- }
+ },
+ "amendment": "P-D12a",
+ "retired": [
+  {
+   "id": "p09_f1",
+   "dir": "results/pd12/p09_f1",
+   "seed": 1009,
+   "factor": 1,
+   "role": "pair",
+   "reason": "stage unreachable: last collision at t=1.8877e+07 yr, pool at 0.840 of start at t=2.4474e+08 yr"
+  },
+  {
+   "id": "p09_f3",
+   "dir": "results/pd12/p09_f3",
+   "seed": 1009,
+   "factor": 3,
+   "role": "pair",
+   "reason": "partner of retired run p09_f1 (the pair is the unit)"
+  }
+ ],
+ "retired_controls": [
+  {
+   "a": "p09_f1",
+   "b": "c09_f1"
+  }
+ ]
 }

@@ -1,0 +1,4 @@
+retired 2026-12-12 under amendment P-D12a (preregistrations/P-D12a.md): stage unreachable.
+last collision t=1.8877e+07 yr; last progress row t=2.4474e+08 yr (gap 225.9 Myr); small-body pool 0.840 of start, stage needs <= 0.75.
+288 sessions run; stopped_by_walltime=1 stage_reached=0 in every session since the last collision.
+Workflow chain stopped by hand for this reason; no stripping statistic had been computed for any run.

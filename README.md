@@ -20,7 +20,7 @@ Known issue [CL]: in the module's hit-and-run branch, the interacting fraction b
 ## Files
 - src/formation_run.c (v2): the simulation. v2 adds collision_log.csv (it separates hit-and-run from partial accretion, which the module's own report gives the same code), a small-body pool column, and an optional stop rule. Physics is unchanged from v1; a same-seed check reproduced v1's collision sequence exactly.
 - analysis/b0_summary.py: exploratory B0 summary.
-- analysis/pd12_analysis.py and analysis/pd12_config.json: the P-D12 analysis and its run list (51 runs: 20 pairs, 10 controls, 1 repeat). Draft, not frozen, not certified.
+- analysis/pd12_analysis.py and analysis/pd12_config.json: the P-D12 analysis and its run list. Frozen and certified (see preregistrations/P-D12.md). Amended 12 December 2026 by preregistrations/P-D12a.md: run p09_f1 could never reach the matched stage (no collision for 226 Myr, pool frozen above the threshold), so pair 9 and control pair 9 were retired under a result-blind rule before any statistic was computed; 49 runs remain (19 pairs, 9 controls, 1 repeat).
 - .github/workflows/b0.yml (v3), publish-results.yml, pd12.yml. pd12.yml refuses to run until pd12_config.json says certified, and chains its own 5.5-hour rounds until every run reaches the matched stage.
 
 ## Runs planned
