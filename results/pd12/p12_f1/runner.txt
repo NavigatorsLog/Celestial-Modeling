@@ -865,3 +865,6 @@ Model name:                              AMD EPYC 9V74 80-Core Processor
 session started 2026-12-12T23:51:22Z
 4
 Model name:                              AMD EPYC 9V74 80-Core Processor
+session started 2026-12-13T03:19:27Z
+4
+Model name:                              INTEL(R) XEON(R) PLATINUM 8573C
